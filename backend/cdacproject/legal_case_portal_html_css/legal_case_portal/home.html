@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find a lawyer | Legal Case Portal</title>
+  <link rel="stylesheet" href="shared.css"><link rel="stylesheet" href="home.css">
+  <script defer src="shared.js"></script><script defer src="home.js"></script>
+</head>
+<body data-page="find-lawyer">
+<div class="app-shell"><div id="sidebar-mount"></div>
+<main class="main-content">
+  <header class="page-heading"><h1>Find a lawyer</h1><p>Filter by budget, expertise and hearings handled.</p></header>
+  <section class="panel filters" aria-label="Lawyer filters">
+    <div class="field"><label for="budget">Budget</label><select id="budget"><option value="25000">Up to ₹25,000</option><option value="50000">Up to ₹50,000</option><option value="100000">Up to ₹1,00,000</option><option value="0">Any budget</option></select></div>
+    <div class="field"><label for="expertise">Expertise</label><select id="expertise"><option>Property</option><option>Criminal</option><option>Family</option><option>Corporate</option><option>Any</option></select></div>
+    <div class="field"><label for="hearings">Hearings handled</label><select id="hearings"><option value="0">Any</option><option value="10">10+</option><option value="25">25+</option><option value="50">50+</option></select></div>
+    <button class="btn" id="searchBtn">Search</button>
+  </section>
+  <div class="results-heading"><h2 class="section-title">Matching lawyers</h2><div class="field sort-field"><label for="sort">Sort by</label><select id="sort"><option value="match">Best match</option><option value="fee">Lowest fee</option><option value="experience">Most experienced</option><option value="rating">Highest rating</option></select></div></div>
+  <section class="cards-grid" id="lawyerResults">
+    <article class="lawyer-card panel"><div class="lawyer-top"><div class="avatar"></div><strong>Adv. Ananya Deshmukh</strong></div><span class="tag">Property</span><p class="detail">Fee: ₹4,500 per hearing</p><p class="detail">Hearings handled: 42</p><div class="card-actions"><button class="btn btn-outline compare">Compare</button><button class="btn select-lawyer">Select lawyer</button></div></article>
+    <article class="lawyer-card panel"><div class="lawyer-top"><div class="avatar"></div><strong>Adv. Rohan Kulkarni</strong></div><span class="tag">Property</span><p class="detail">Fee: ₹7,000 per hearing</p><p class="detail">Hearings handled: 68</p><div class="card-actions"><button class="btn btn-outline compare">Compare</button><button class="btn select-lawyer">Select lawyer</button></div></article>
+    <article class="lawyer-card panel"><div class="lawyer-top"><div class="avatar"></div><strong>Adv. Meera Shah</strong></div><span class="tag">Property</span><p class="detail">Fee: ₹3,500 per hearing</p><p class="detail">Hearings handled: 19</p><div class="card-actions"><button class="btn btn-outline compare">Compare</button><button class="btn select-lawyer">Select lawyer</button></div></article>
+  </section>
+  <p class="muted result-message" id="resultMessage" aria-live="polite"></p>
+</main></div></body></html>

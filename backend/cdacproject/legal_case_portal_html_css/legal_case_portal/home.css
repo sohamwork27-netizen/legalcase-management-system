@@ -1,0 +1,15 @@
+.filters { padding: 22px 19px; display: flex; align-items: end; gap: 19px; flex-wrap: wrap; }
+.filters .field { width: 205px; }
+.filters .btn { min-width: 97px; }
+.results-heading { display: flex; justify-content: space-between; align-items: end; margin: 25px 0 22px; }
+.sort-field { width: 204px; }
+.lawyer-card { padding: 19px; min-height: 272px; }
+.lawyer-top { display: flex; align-items: center; gap: 17px; margin-bottom: 14px; min-height: 55px; }
+.lawyer-top strong { font-size: 17px; }
+.avatar { width: 58px; height: 58px; border-radius: 50%; background: #e4edf5; flex: 0 0 58px; }
+.tag { display: inline-block; background: #e8eef3; color: #4d6171; border-radius: 20px; padding: 6px 12px; font-size: 13px; }
+.detail { color: #77818a; margin: 13px 0; font-size: 15px; }
+.card-actions { display: flex; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
+.card-actions .btn { padding: 11px 17px; min-height: 46px; }
+.result-message { margin-top: 14px; font-size: 13px; }
+@media(max-width: 800px) { .filters .field { width: 100%; } .filters .btn { width: 100%; } .results-heading { align-items: start; flex-direction: column; gap: 14px; } }

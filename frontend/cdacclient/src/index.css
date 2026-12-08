@@ -1,0 +1,375 @@
+/* Legal Case Portal — Find a Lawyer page */
+:root {
+  --navy: #102941;
+  --navy-light: #1d5279;
+  --ink: #202d3b;
+  --muted: #68717a;
+  --page: #f4f5f7;
+  --border: #d5d9dd;
+  --white: #ffffff;
+  --tag: #e7eef5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 16px;
+}
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 303px;
+  min-height: 100vh;
+  padding: 32px 20px;
+  background: var(--navy);
+  color: #eaf0f6;
+}
+
+.brand {
+  margin: 0 0 34px;
+  color: #f4f6f8;
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  min-height: 58px;
+  padding: 0 16px;
+  border-radius: 9px;
+  color: #d0dbe6;
+  font-size: 19px;
+  text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #fff;
+}
+
+.nav-link.active {
+  background: #fff;
+  color: #202d3b;
+  font-weight: 700;
+}
+
+.main-content {
+  margin-left: 303px;
+  padding: 39px 45px 60px;
+  min-height: 100vh;
+}
+
+.page-header h1 {
+  margin: 0 0 2px;
+  color: #182b3e;
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: 30px;
+  line-height: 1.35;
+  letter-spacing: -0.6px;
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.filter-panel {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  margin-top: 24px;
+  padding: 19px 20px 20px;
+  min-height: 121px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+}
+
+.filter-field,
+.sort-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.filter-field {
+  width: 213px;
+}
+
+select {
+  width: 100%;
+  height: 55px;
+  padding: 0 16px;
+  border: 1px solid #999da1;
+  border-radius: 9px;
+  background: #fff;
+  color: #17191c;
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+select:focus {
+  border-color: var(--navy-light);
+  box-shadow: 0 0 0 3px rgba(29, 82, 121, 0.12);
+}
+
+.button {
+  min-height: 56px;
+  padding: 0 22px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.button-primary {
+  border: 1px solid var(--navy-light);
+  background: var(--navy-light);
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: #174363;
+}
+
+.search-button {
+  min-width: 100px;
+  margin-bottom: 0;
+}
+
+.results-section {
+  margin-top: 26px;
+}
+
+.results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 79px;
+}
+
+.results-heading h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.sort-field {
+  width: 212px;
+  margin-top: 1px;
+}
+
+.sort-field select {
+  height: 55px;
+}
+
+.lawyer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+  margin-top: 24px;
+}
+
+.lawyer-card {
+  min-height: 284px;
+  padding: 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  box-shadow: 0 1px 2px rgba(15, 35, 55, 0.025);
+}
+
+.lawyer-identity {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 62px;
+  margin-bottom: 12px;
+}
+
+.avatar {
+  flex: 0 0 60px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #e5edf5;
+}
+
+.lawyer-identity h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.expertise-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 31px;
+  padding: 3px 12px;
+  border-radius: 18px;
+  background: var(--tag);
+  color: #344454;
+  font-size: 15px;
+}
+
+.lawyer-detail {
+  margin: 13px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 13px;
+}
+
+.button-outline {
+  border: 1px solid #25475f;
+  background: #fff;
+  color: #345267;
+}
+
+.button-outline:hover {
+  background: #f0f5f8;
+}
+
+.card-actions .button {
+  min-height: 56px;
+  padding: 0 22px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1150px) {
+  .sidebar {
+    width: 250px;
+  }
+
+  .main-content {
+    margin-left: 250px;
+    padding-right: 28px;
+    padding-left: 28px;
+  }
+
+  .lawyer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-panel {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 760px) {
+  .sidebar {
+    position: static;
+    width: 100%;
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .brand {
+    margin-bottom: 16px;
+  }
+
+  .navigation {
+    flex-direction: row;
+    gap: 6px;
+    overflow-x: auto;
+  }
+
+  .nav-link {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 28px 18px 40px;
+  }
+
+  .page-header h1 {
+    font-size: 26px;
+  }
+
+  .filter-panel {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .filter-field,
+  .sort-field {
+    width: 100%;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .results-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .lawyer-grid {
+    grid-template-columns: 1fr;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 390px) {
+  .card-actions {
+    gap: 10px;
+  }
+
+  .card-actions .button {
+    padding: 0 14px;
+    font-size: 14px;
+  }
+
+  .lawyer-identity {
+    gap: 12px;
+  }
+
+  .lawyer-identity h3 {
+    font-size: 17px;
+  }
+}

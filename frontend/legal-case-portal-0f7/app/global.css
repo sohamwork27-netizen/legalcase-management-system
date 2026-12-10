@@ -1,0 +1,591 @@
+@import "@fontsource-variable/montserrat";
+
+@import "tailwindcss";
+@import "@agent-native/toolkit/styles.css";
+
+@source "./**/*.{ts,tsx}";
+
+@theme inline {
+  --color-action: hsl(var(--action));
+  --color-action-foreground: hsl(var(--action-foreground));
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 235 30% 16%;
+  --card: 0 0% 100%;
+  --card-foreground: 235 30% 16%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 235 30% 16%;
+  --primary: 234 52% 26%;
+  --primary-foreground: 0 0% 100%;
+  --action: 262 83% 58%;
+  --action-foreground: 0 0% 100%;
+  --secondary: 250 40% 98%;
+  --secondary-foreground: 235 30% 16%;
+  --muted: 250 30% 97%;
+  --muted-foreground: 235 12% 44%;
+  --accent: 262 60% 96%;
+  --accent-foreground: 262 60% 40%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 240 20% 92%;
+  --input: 240 20% 90%;
+  --ring: 262 83% 58%;
+  --radius: 0.75rem;
+  --sidebar-background: 234 52% 26%;
+  --sidebar-foreground: 250 40% 86%;
+  --sidebar-primary: 0 0% 100%;
+  --sidebar-primary-foreground: 234 52% 26%;
+  --sidebar-accent: 234 45% 34%;
+  --sidebar-accent-foreground: 0 0% 100%;
+  --sidebar-border: 234 40% 36%;
+  --sidebar-ring: 262 83% 58%;
+  --chat-sidebar-width: 17.5rem;
+  --chat-sidebar-content-inset: 0.5rem;
+  --chat-sidebar-row-padding: 0.75rem;
+  --chat-sidebar-title-fade: 1.25rem;
+}
+
+.chat-layout-shell {
+  --agent-layout-left-drawer-expanded-width: var(--chat-sidebar-width);
+  --agent-layout-left-drawer-collapsed-width: 3rem;
+  --agent-native-lower-surface: var(--agent-kit-nav-surface);
+}
+
+/* From Uiverse.io by zanina-yassine - https://uiverse.io/zanina-yassine/bad-cat-10
+MIT License, Copyright (c) zanina-yassine (Yassine Zanina) */
+.legal-login-page {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  padding: 2rem 1rem;
+  background: hsl(var(--background));
+}
+
+.legal-login-modal {
+  width: min(450px, 100%);
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #dcf9e0 0%, #ffffff 30.21%);
+  box-shadow:
+    0 187px 75px rgba(0, 0, 0, 0.01),
+    0 105px 63px rgba(0, 0, 0, 0.05),
+    0 47px 47px rgba(0, 0, 0, 0.09),
+    0 12px 26px rgba(0, 0, 0, 0.1);
+}
+
+.legal-login-banner {
+  width: 100%;
+  height: 30px;
+  background: #dcf9e0;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+.legal-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legal-login-title {
+  margin: 0 20px 5px;
+  color: #2b2b2f;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.legal-login-description {
+  max-width: 80%;
+  margin: 0 auto;
+  color: #5f5d6b;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  text-align: center;
+}
+
+.legal-login-tabs {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin: 10px 20px 0;
+  padding: 2px;
+  border-radius: 9px;
+  background-color: #ebebec;
+}
+
+.legal-login-tab {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 50%;
+  height: 28px;
+  align-self: stretch;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #2b2b2f;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.legal-login-indicator {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  z-index: 1;
+  width: calc(50% - 2px);
+  height: 28px;
+  transform: translateX(0);
+  border: 0.5px solid rgba(0, 0, 0, 0.04);
+  border-radius: 7px;
+  background: #fff;
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.12),
+    0 3px 1px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease-out;
+}
+
+.legal-login-tabs[data-role="lawyer"]:not(:hover) .legal-login-indicator {
+  transform: translateX(100%);
+}
+
+.legal-login-tab--client:hover ~ .legal-login-indicator,
+.legal-login-tab--client:focus-visible ~ .legal-login-indicator {
+  transform: translateX(0);
+}
+
+.legal-login-tab--lawyer:hover ~ .legal-login-indicator,
+.legal-login-tab--lawyer:focus-visible ~ .legal-login-indicator {
+  transform: translateX(100%);
+}
+
+.legal-login-tab:focus-visible,
+.legal-login-submit:focus-visible {
+  outline: 2px solid #34744b;
+  outline-offset: 3px;
+}
+
+.legal-login-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px 20px 10px;
+}
+
+.legal-login-benefits > span {
+  color: #2b2b2f;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.legal-login-benefits ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legal-login-benefits li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.legal-login-benefits li > span:last-child {
+  color: #5f5d6b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.legal-login-check {
+  display: grid;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  place-items: center;
+  border-radius: 50%;
+  background: #111;
+  color: #fff;
+}
+
+.legal-login-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 20px 8px;
+}
+
+.legal-login-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  border-top: 1px solid #ebebec;
+}
+
+.legal-login-footer-note {
+  color: #2b2b2f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.legal-login-submit {
+  display: flex;
+  width: min(215px, 62%);
+  height: 40px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 0;
+  border-radius: 7px;
+  outline: none;
+  background: #0bdd12;
+  box-shadow:
+    0 0.5px 0.5px #efefef,
+    0 1px 0.5px rgba(239, 239, 239, 0.5);
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.15, 0.83, 0.66, 1);
+}
+
+.legal-login-submit:hover {
+  background-color: #07b90d;
+}
+
+.legal-login-register {
+  margin: 0;
+  padding: 0 20px 18px;
+  color: #5f5d6b;
+  font-size: 12px;
+  text-align: center;
+}
+
+.legal-login-register a {
+  color: #24733b;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.legal-login-register a:hover {
+  text-decoration: underline;
+}
+
+/* From Uiverse.io by barisdogansutcu - https://uiverse.io/barisdogansutcu/light-rat-32
+MIT License, Copyright (c) barisdogansutcu (Barış Doğan Sütçü) */
+.legal-login-loader {
+  width: 3.25em;
+  transform-origin: center;
+  animation: legal-login-rotate4 2s linear infinite;
+}
+
+.legal-login-loader circle {
+  fill: none;
+  stroke: hsl(214, 97%, 59%);
+  stroke-width: 2;
+  stroke-dasharray: 1, 200;
+  stroke-dashoffset: 0;
+  stroke-linecap: round;
+  animation: legal-login-dash4 1.5s ease-in-out infinite;
+}
+
+@keyframes legal-login-rotate4 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes legal-login-dash4 {
+  0% {
+    stroke-dasharray: 1, 200;
+    stroke-dashoffset: 0;
+  }
+
+  50% {
+    stroke-dasharray: 90, 200;
+    stroke-dashoffset: -35px;
+  }
+
+  100% {
+    stroke-dashoffset: -125px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .legal-login-loader,
+  .legal-login-loader circle {
+    animation: none;
+  }
+}
+
+.site-shell {
+  --background: 150 20% 97%;
+  --foreground: 155 18% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 155 18% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 155 18% 15%;
+  --primary: 158 24% 20%;
+  --primary-foreground: 0 0% 100%;
+  --action: 151 38% 36%;
+  --action-foreground: 0 0% 100%;
+  --secondary: 145 19% 93%;
+  --secondary-foreground: 155 18% 15%;
+  --muted: 145 15% 94%;
+  --muted-foreground: 152 9% 43%;
+  --accent: 145 25% 89%;
+  --accent-foreground: 153 25% 25%;
+  --border: 145 13% 86%;
+  --input: 145 13% 84%;
+  --ring: 151 38% 36%;
+  --radius: 0.9rem;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+/* Phones get one app bar: the layout bar carries the thread title and
+   toolbar, so the AgentKit header would stack a second 48px bar. */
+@media (max-width: 47.99rem) {
+  [data-chat-header-in-app-bar="true"] .agentkit-chat-header {
+    display: none;
+  }
+}
+
+.agentkit-chat-empty-copy {
+  text-align: center;
+}
+
+.agentkit-chat-empty-copy h1 {
+  margin: 0;
+  color: hsl(var(--foreground));
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.agent-kit-chat-footer-stack {
+  /* Matches the transcript text lane (the lane minus its 1rem padding). */
+  inline-size: min(
+    100%,
+    calc(var(--agent-kit-conversation-max-width, 47rem) - 2rem)
+  );
+  margin-inline: auto;
+  pointer-events: auto;
+}
+
+.agent-kit-chat-footer-stack > .agentkit-composer-stack {
+  inline-size: 100%;
+}
+
+.agent-kit-chat-guided-question {
+  max-block-size: min(32rem, 58dvh);
+  overflow: auto;
+  margin-block-end: 0.5rem;
+  border: 1px solid var(--agentkit-border);
+  border-radius: var(--agentkit-radius);
+  background: var(--agentkit-surface);
+  box-shadow: var(--agentkit-elevation);
+}
+
+.chat-sidebar-history .an-chat-history__list {
+  padding-top: 0;
+}
+
+.chat-sidebar-history .an-chat-history__section-label {
+  padding: 8px
+    calc(var(--chat-sidebar-content-inset) + var(--chat-sidebar-row-padding))
+    5px;
+  color: hsl(var(--sidebar-foreground));
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.chat-sidebar-history.an-chat-history--rail .an-chat-history-row {
+  margin-inline: var(--chat-sidebar-content-inset);
+  border-radius: calc(var(--radius) + 2px);
+}
+
+.chat-sidebar-history.an-chat-history--rail .an-chat-history__skeleton-row {
+  min-height: 32px;
+  margin-inline: var(--chat-sidebar-content-inset);
+  padding-inline: var(--chat-sidebar-row-padding);
+}
+
+.chat-sidebar-history.an-chat-history--rail .an-chat-history-row__button {
+  min-height: 32px;
+  padding-block: 6px;
+  padding-inline: var(--chat-sidebar-row-padding);
+  color: hsl(var(--sidebar-foreground));
+}
+
+/* The ⋯ trigger sits 3px in from the row edge and is 24px wide, so it
+   reaches 15px into the title line past the row padding. */
+.chat-sidebar-history.an-chat-history--rail {
+  --an-chat-history-menu-clearance: calc(
+    1.6875rem - var(--chat-sidebar-row-padding)
+  );
+}
+
+/* Pinned rows hide their trigger until hover here, so they fade only then. */
+.chat-sidebar-history.an-chat-history--rail
+  .an-chat-history-row--pinned:not(
+    :hover,
+    :focus-within,
+    .an-chat-history-row--menu-open
+  )
+  .an-chat-history-row__topline {
+  mask-image: none;
+}
+
+.chat-sidebar-history .an-chat-history-row__title {
+  flex: 1 1 auto;
+  color: hsl(var(--sidebar-accent-foreground));
+  font-size: 13px;
+  font-weight: 400;
+  text-overflow: clip;
+}
+
+.chat-sidebar-thread-title-shell {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+}
+
+.chat-sidebar-thread-title {
+  display: block;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.chat-sidebar-thread-running {
+  color: hsl(var(--sidebar-foreground) / 0.72);
+}
+
+.chat-sidebar-thread-title[data-overflow="true"] {
+  mask-image: linear-gradient(
+    to right,
+    hsl(var(--foreground)) 0,
+    hsl(var(--foreground)) calc(100% - var(--chat-sidebar-title-fade)),
+    hsl(var(--foreground) / 0) 100%
+  );
+}
+
+.chat-sidebar-thread-title__content {
+  display: block;
+  width: max-content;
+  transform: translateX(0);
+}
+
+.an-chat-history-row:hover
+  .chat-sidebar-thread-title[data-overflow="true"]
+  .chat-sidebar-thread-title__content {
+  animation: chat-sidebar-title-reveal
+    var(--chat-sidebar-title-duration, 1800ms) ease-in-out 350ms;
+}
+
+.chat-sidebar-history.an-chat-history--rail
+  .an-chat-history-row__menu-trigger--pinned {
+  pointer-events: none;
+  opacity: 0;
+}
+
+.chat-sidebar-history.an-chat-history--rail
+  .an-chat-history-row:hover
+  .an-chat-history-row__menu-trigger--pinned,
+.chat-sidebar-history.an-chat-history--rail
+  .an-chat-history-row:focus-within
+  .an-chat-history-row__menu-trigger--pinned,
+.chat-sidebar-history.an-chat-history--rail
+  .an-chat-history-row__menu-trigger--pinned[aria-expanded="true"] {
+  pointer-events: auto;
+  opacity: 1;
+}
+
+@keyframes chat-sidebar-title-reveal {
+  to {
+    transform: translateX(calc(-1 * var(--chat-sidebar-title-shift, 0px)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .an-chat-history-row:hover .chat-sidebar-thread-title__content {
+    animation: none;
+  }
+}
+
+.chat-sidebar-history.an-chat-history--rail
+  .an-chat-history-row--active
+  .an-chat-history-row__button {
+  background: hsl(var(--sidebar-accent));
+  color: hsl(var(--sidebar-accent-foreground));
+}
+
+.dark {
+  --background: 0 0% 13%;
+  --foreground: 0 0% 90%;
+  --card: 0 0% 16.47%;
+  --card-foreground: 0 0% 90%;
+  --popover: 0 0% 15%;
+  --popover-foreground: 0 0% 90%;
+  --primary: 43 70% 55%;
+  --primary-foreground: 222 60% 12%;
+  --secondary: 0 0% 18%;
+  --secondary-foreground: 0 0% 90%;
+  --muted: 0 0% 16%;
+  --muted-foreground: 0 0% 60%;
+  --accent: 0 0% 18%;
+  --accent-foreground: 0 0% 90%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 24%;
+  --input: 0 0% 24%;
+  --ring: 0 0% 60%;
+  --radius: 0.5rem;
+  --sidebar-background: 0 0% 10%;
+  --sidebar-foreground: 0 0% 60%;
+  --sidebar-primary: 0 0% 75%;
+  --sidebar-primary-foreground: 0 0% 10%;
+  --sidebar-accent: 0 0% 16%;
+  --sidebar-accent-foreground: 0 0% 90%;
+  --sidebar-border: 0 0% 20%;
+  --sidebar-ring: 0 0% 60%;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Montserrat Variable", "Montserrat", sans-serif;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.22);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.34);
+}

@@ -13,7 +13,7 @@ export default function Index() {
       <header className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
         <Link to="/" className="flex items-center gap-3">
           <span className="grid h-11 w-11 place-items-center rounded-2xl bg-emerald-950 text-white shadow-lg shadow-emerald-950/15"><Scale size={23} /></span>
-          <span><span className="block text-lg font-bold tracking-tight">LexPortal</span><span className="block text-[10px] font-semibold uppercase tracking-[.2em] text-slate-400">Legal workspace</span></span>
+          <span><span className="block text-lg font-bold tracking-tight">NyaySathi</span><span className="block text-[10px] font-semibold uppercase tracking-[.2em] text-slate-400">Legal workspace</span></span>
         </Link>
         <div className="flex items-center gap-2">
           <Link to="/privacy" className="hidden rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-600 hover:bg-white sm:inline-flex">Privacy</Link>
@@ -55,7 +55,7 @@ export default function Index() {
           <div className="mx-auto max-w-7xl px-5 sm:px-8"><div className="max-w-xl"><p className="text-xs font-bold uppercase tracking-[.2em] text-emerald-700">Built for focused work</p><h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950">The essentials, working together.</h2></div><div className="mt-9 grid gap-4 md:grid-cols-3">{features.map(({icon:Icon,title,text})=><article key={title} className="rounded-2xl border border-slate-100 bg-[#fbfcfb] p-6 transition hover:-translate-y-1 hover:shadow-lg hover:shadow-slate-900/5"><span className="grid h-11 w-11 place-items-center rounded-xl bg-emerald-50 text-emerald-800"><Icon size={21}/></span><h3 className="mt-5 text-base font-bold text-slate-900">{title}</h3><p className="mt-2 text-sm leading-6 text-slate-500">{text}</p></article>)}</div></div>
         </section>
       </main>
-      <footer className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-7 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-8"><span>© {new Date().getFullYear()} LexPortal · Online Legal Case Management</span><span>Designed for a more organised legal workflow</span></footer>
+      <footer className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-7 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-8"><span>© {new Date().getFullYear()} NyaySathi · Online Legal Case Management</span><span>Designed for a more organised legal workflow</span></footer>
     </div>
   );
 }

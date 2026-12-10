@@ -12,7 +12,7 @@ export default function AppLayout() {
         <Topbar onMenuClick={() => setSidebarOpen(true)} />
         <main className="mx-auto w-full max-w-[1440px] px-4 py-7 md:px-8 md:py-9">
           <Outlet />
-          <footer className="mt-12 border-t border-slate-200 py-5 text-center text-[11px] text-slate-400">© 2026 LexPortal · Online Legal Case Management</footer>
+          <footer className="mt-12 border-t border-slate-200 py-5 text-center text-[11px] text-slate-400">© 2026 NyaySathi · Online Legal Case Management</footer>
         </main>
       </div>
     </div>

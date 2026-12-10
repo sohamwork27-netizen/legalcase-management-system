@@ -22,7 +22,7 @@ export default function AuthShell({ children, mode = 'signin' }) {
             <Scale size={23} strokeWidth={1.8} />
           </span>
           <span>
-            <span className="block text-lg font-bold tracking-tight">LexPortal</span>
+            <span className="block text-lg font-bold tracking-tight">NyaySathi</span>
             <span className="mt-0.5 block text-[10px] font-semibold uppercase tracking-[.2em] text-emerald-100/60">Legal workspace</span>
           </span>
         </Link>
@@ -61,7 +61,7 @@ export default function AuthShell({ children, mode = 'signin' }) {
           </div>
         </div>
 
-        <p className="relative z-10 text-[11px] text-emerald-100/45">© {new Date().getFullYear()} LexPortal · Online Legal Case Management</p>
+        <p className="relative z-10 text-[11px] text-emerald-100/45">© {new Date().getFullYear()} NyaySathi · Online Legal Case Management</p>
       </section>
 
       <section className="flex min-h-screen flex-col px-5 py-6 sm:px-8 lg:px-10 xl:px-14">
@@ -71,7 +71,7 @@ export default function AuthShell({ children, mode = 'signin' }) {
           </Link>
           <Link to="/" className="flex items-center gap-2 lg:hidden">
             <span className="grid h-9 w-9 place-items-center rounded-xl bg-emerald-950 text-white"><Scale size={19} /></span>
-            <span className="text-base font-bold tracking-tight text-slate-900">LexPortal</span>
+            <span className="text-base font-bold tracking-tight text-slate-900">NyaySathi</span>
           </Link>
         </header>
 

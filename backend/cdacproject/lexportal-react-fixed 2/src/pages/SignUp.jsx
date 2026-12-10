@@ -57,7 +57,7 @@ export default function SignUp() {
       <div className="mb-6">
         <p className="text-xs font-bold uppercase tracking-[.18em] text-emerald-700">Get started</p>
         <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-[2.1rem]">Create your account</h2>
-        <p className="mt-2 text-sm leading-6 text-slate-500">Set up your LexPortal profile to manage your legal matters in one place.</p>
+        <p className="mt-2 text-sm leading-6 text-slate-500">Set up your NyaySathi profile to manage your legal matters in one place.</p>
       </div>
 
       {error && <div role="alert" className="mb-4 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm leading-6 text-rose-700">{error}</div>}
@@ -118,7 +118,7 @@ export default function SignUp() {
 
         <label className="flex cursor-pointer items-start gap-2.5 pt-1 text-xs leading-5 text-slate-500">
           <input type="checkbox" name="acceptTerms" checked={form.acceptTerms} onChange={update} className="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 accent-emerald-900" />
-          <span>I agree to the <Link to="/privacy" className="font-semibold text-emerald-800 hover:text-emerald-950">privacy policy</Link> and the terms of using LexPortal.</span>
+          <span>I agree to the <Link to="/privacy" className="font-semibold text-emerald-800 hover:text-emerald-950">privacy policy</Link> and the terms of using NyaySathi.</span>
         </label>
 
         <button type="submit" disabled={submitting} className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-emerald-950 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-950/10 transition hover:-translate-y-0.5 hover:bg-emerald-900 disabled:cursor-not-allowed disabled:opacity-60">

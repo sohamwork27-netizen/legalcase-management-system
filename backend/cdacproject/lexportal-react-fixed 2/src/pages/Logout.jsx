@@ -4,7 +4,7 @@ import { ArrowRight, Check, LogIn, Scale, ShieldCheck } from 'lucide-react';
 
 export default function Logout() {
   useEffect(() => {
-    // Clear only the LexPortal demo sign-in markers. Do not clear unrelated app data.
+    // Clear only the NyaySathi demo sign-in markers. Do not clear unrelated app data.
     localStorage.removeItem('lexportal_demo_user');
     sessionStorage.removeItem('lexportal_demo_user');
   }, []);
@@ -22,7 +22,7 @@ export default function Logout() {
               <Scale size={23} strokeWidth={1.8} />
             </span>
             <span className="text-left">
-              <span className="block text-lg font-bold tracking-tight text-slate-900">LexPortal</span>
+              <span className="block text-lg font-bold tracking-tight text-slate-900">NyaySathi</span>
               <span className="mt-0.5 block text-[10px] font-semibold uppercase tracking-[.2em] text-slate-400">Legal workspace</span>
             </span>
           </Link>
@@ -36,7 +36,7 @@ export default function Logout() {
           <p className="mt-8 text-[11px] font-bold uppercase tracking-[.2em] text-emerald-800">Signed out</p>
           <h1 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-[2.1rem]">You have been logged out</h1>
           <p className="mx-auto mt-3 max-w-sm text-sm leading-6 text-slate-500">
-            Your LexPortal demo session has ended. Thank you for using your legal workspace. You can sign in again whenever you are ready.
+            Your NyaySathi demo session has ended. Thank you for using your legal workspace. You can sign in again whenever you are ready.
           </p>
 
           <div className="mt-8 rounded-2xl border border-emerald-100 bg-emerald-50/70 px-4 py-3 text-left">
@@ -50,12 +50,12 @@ export default function Logout() {
             <LogIn size={17} /> Sign in again <ArrowRight size={16} />
           </Link>
           <Link to="/" className="mt-4 inline-flex min-h-10 items-center justify-center rounded-xl px-4 text-sm font-semibold text-slate-500 transition hover:bg-slate-50 hover:text-emerald-900">
-            Return to LexPortal home
+            Return to NyaySathi home
           </Link>
         </div>
       </section>
 
-      <p className="relative mt-7 text-center text-[11px] text-slate-400">© {new Date().getFullYear()} LexPortal · Online Legal Case Management</p>
+      <p className="relative mt-7 text-center text-[11px] text-slate-400">© {new Date().getFullYear()} NyaySathi · Online Legal Case Management</p>
     </main>
   );
 }

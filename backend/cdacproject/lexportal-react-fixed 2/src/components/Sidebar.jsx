@@ -18,7 +18,7 @@ export default function Sidebar({ open, onClose }) {
         <div className="mb-10 flex items-center justify-between">
           <Link to="/dashboard" className="flex items-center gap-3" onClick={onClose}>
             <span className="grid h-10 w-10 place-items-center rounded-xl bg-emerald-950 text-white"><Scale size={22} /></span>
-            <span><span className="block text-lg font-bold tracking-tight text-slate-900">LexPortal</span><span className="block text-[10px] font-semibold uppercase tracking-[0.19em] text-slate-400">Legal workspace</span></span>
+            <span><span className="block text-lg font-bold tracking-tight text-slate-900">NyaySathi</span><span className="block text-[10px] font-semibold uppercase tracking-[0.19em] text-slate-400">Legal workspace</span></span>
           </Link>
           <button className="rounded-lg p-2 text-slate-500 hover:bg-slate-100 lg:hidden" onClick={onClose} aria-label="Close navigation"><X size={19} /></button>
         </div>

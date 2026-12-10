@@ -47,7 +47,7 @@ export default function SignIn() {
     <AuthShell mode="signin">
       <div className="mb-8">
         <p className="text-xs font-bold uppercase tracking-[.18em] text-emerald-700">Welcome back</p>
-        <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-[2.1rem]">Sign in to LexPortal</h2>
+        <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-[2.1rem]">Sign in to NyaySathi</h2>
         <p className="mt-2 text-sm leading-6 text-slate-500">Enter your account details to continue to your legal workspace.</p>
       </div>
 
@@ -92,7 +92,7 @@ export default function SignIn() {
         </button>
       </form>
 
-      <div className="my-7 flex items-center gap-3"><span className="h-px flex-1 bg-slate-200" /><span className="text-[10px] font-medium uppercase tracking-[.16em] text-slate-400">New to LexPortal?</span><span className="h-px flex-1 bg-slate-200" /></div>
+      <div className="my-7 flex items-center gap-3"><span className="h-px flex-1 bg-slate-200" /><span className="text-[10px] font-medium uppercase tracking-[.16em] text-slate-400">New to NyaySathi?</span><span className="h-px flex-1 bg-slate-200" /></div>
       <Link to="/sign-up" className="flex min-h-11 w-full items-center justify-center rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-emerald-200 hover:bg-emerald-50/60 hover:text-emerald-900">Create an account</Link>
       <p className="mt-6 text-center text-[11px] leading-5 text-slate-400">By signing in, you agree to use this portal in accordance with your organisation's access and security policies.</p>
     </AuthShell>

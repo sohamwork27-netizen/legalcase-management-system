@@ -1,0 +1,3 @@
+import { Link } from 'react-router-dom';
+import { ArrowLeft } from 'lucide-react';
+export default function NotFound(){return <div className="grid min-h-[60vh] place-items-center text-center"><div><p className="text-sm font-bold text-emerald-700">404 · Page not found</p><h1 className="mt-3 text-3xl font-bold text-slate-900">This page is not here.</h1><p className="mt-2 text-sm text-slate-500">The page may have moved or the address may be incorrect.</p><Link to="/dashboard" className="mt-6 inline-flex items-center gap-2 rounded-xl bg-emerald-950 px-4 py-2.5 text-sm font-semibold text-white"><ArrowLeft size={15}/> Back to dashboard</Link></div></div>}
